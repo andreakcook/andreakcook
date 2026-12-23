@@ -40,7 +40,7 @@ I build data foundations and AI tools for growing businesses and nonprofits: get
 
 ## Stack
 
-Python · Node · MCP · Claude · Salesforce · Apex · Flow · Power BI · Azure SQL Database · T-SQL · C# · SQL Server · PowerShell · Power Query · DAX · SharePoint
+Power Platform · Azure · Salesforce · Python · Claude · Power BI · Dataverse · MCP · Power Automate · Apex · Flow · SQL Server · Azure SQL Database · SharePoint · Entra ID · T-SQL · DAX · C# · Power Query · Node · PowerShell
 
 ## Contact
 
