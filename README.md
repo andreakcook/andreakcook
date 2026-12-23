@@ -2,14 +2,14 @@
 
 I build data foundations and AI tools for growing businesses and nonprofits: getting data from separate systems into one clear picture, then building and running the tools that put it to work.
 
-**See every build, filter by stack or sector, and try the live demos:** [andreakcook.github.io](https://andreakcook.github.io)
+**See every solution, filter by stack or sector, and try the live demos:** [andreakcook.github.io](https://andreakcook.github.io)
 
 ## Start here
 
-| | Build | The question it answers |
+| | Solution | The question it answers |
 | --- | --- | --- |
 | 1 | [Monthly Report Autopilot](https://github.com/andreakcook/monthly-report-autopilot) | What if the monthly report built itself, and your team just checked it? |
-| 2 | [AI Ops Platform Architecture](https://github.com/andreakcook/ai-ops-platform-architecture) | How can AI assistants work in your business records and still leave a trail a person can read? |
+| 2 | [AI Operating System](https://github.com/andreakcook/ai-ops-platform-architecture) | How can AI assistants work in your business records and still leave a trail a person can read? |
 | 3 | [Four Systems, One Answer](https://github.com/andreakcook/four-systems-one-answer) | Our numbers live in four systems and never match. Which one is right? |
 | 4 | [Gift to Ledger Reconciliation](https://github.com/andreakcook/gift-to-ledger-reconciliation) | Does what development says we raised match what finance booked, by fund, and what do we do about the gaps? |
 | 5 | [Discovery to Scope](https://github.com/andreakcook/discovery-to-scope) | How do we get from a good discovery conversation to a scope and estimate both sides trust, fast and consistently? |
